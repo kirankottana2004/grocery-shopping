@@ -21,19 +21,19 @@ const connectDB = async () => {
 const categories = [
   {
     categoryName: "Fruits",
-    categoryImage: "https://via.placeholder.com/200x200?text=Fruits"
+    categoryImage: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc-Wzl5Dq6K2jyuBKMj0em4G6bpfGBBEDNAA&s"
   },
   {
     categoryName: "Vegetables",
-    categoryImage: "https://via.placeholder.com/200x200?text=Vegetables"
+    categoryImage: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM0iy8iGZSckd8nYmYPsnZQCUDYo6MK21qGg&s"
   },
   {
     categoryName: "Dairy",
-    categoryImage: "https://via.placeholder.com/200x200?text=Dairy"
+    categoryImage: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXJq25crVRYwRcR5Zr07WMOGISzEo-n1A0EQ&s"
   },
   {
     categoryName: "Grains",
-    categoryImage: "https://via.placeholder.com/200x200?text=Grains"
+    categoryImage: " https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpn1Hu4CHFS00PM_LAJdT42quwLUtxauUlxw&s "
   }
 ];
 
@@ -44,7 +44,7 @@ const products = [
     rate: 120,
     stocks: 50,
     kilogramOption: [0.5, 1, 2],
-    url: "https://via.placeholder.com/300x300?text=Apples",
+    url: "https://img.freepik.com/free-psd/close-up-delicious-apples_23-2151868340.jpg?t=st=1754383180~exp=1754386780~hmac=1ec0ef366935ae27cf190493648030aade04398a676fb9b0cabf298824ea29b4",
     public_id: "sample_apples_id"
   },
   {
@@ -52,7 +52,7 @@ const products = [
     rate: 80,
     stocks: 30,
     kilogramOption: [0.5, 1, 2],
-    url: "https://via.placeholder.com/300x300?text=Bananas",
+    url: "https://static.sadhguru.org/d/46272/1633511892-1633511891049.jpg",
     public_id: "sample_bananas_id"
   },
   {
@@ -60,7 +60,7 @@ const products = [
     rate: 60,
     stocks: 40,
     kilogramOption: [0.5, 1, 2],
-    url: "https://via.placeholder.com/300x300?text=Carrots",
+    url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIRuQCL9u5_VN4nG3lRjU84F-rIYm8fiWTmA&s",
     public_id: "sample_carrots_id"
   },
   {
@@ -68,7 +68,7 @@ const products = [
     rate: 50,
     stocks: 25,
     kilogramOption: [1, 2],
-    url: "https://via.placeholder.com/300x300?text=Milk",
+    url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCQu1MsM5LFfIjptHO0r0QPWrRn8B3q4g6vQ&s",
     public_id: "sample_milk_id"
   }
 ];
